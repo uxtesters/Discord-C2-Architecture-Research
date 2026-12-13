@@ -1,0 +1,2453 @@
+('/home/grvns/Documents/Github Repo/Discord Bot/build/server/PYZ-00.pyz',
+ [('PIL',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/__init__.py',
+   'PYMODULE'),
+  ('PIL.AvifImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/AvifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BlpImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/BlpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BmpImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/BmpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BufrStubImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/BufrStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ExifTags.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/Image.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageChops.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageColor.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageFile.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageFilter.py',
+   'PYMODULE'),
+  ('PIL.ImageGrab',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageGrab.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageMode.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageOps.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageShow.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageTk.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImageWin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PdfParser.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/TiffTags.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/_binary.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/_deprecate.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/_typing.py',
+   'PYMODULE'),
+  ('PIL._util',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/_util.py',
+   'PYMODULE'),
+  ('PIL._version',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/_version.py',
+   'PYMODULE'),
+  ('PIL.features',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/PIL/features.py',
+   'PYMODULE'),
+  ('__future__', '/usr/lib/python3.14/__future__.py', 'PYMODULE'),
+  ('_aix_support', '/usr/lib/python3.14/_aix_support.py', 'PYMODULE'),
+  ('_ast_unparse', '/usr/lib/python3.14/_ast_unparse.py', 'PYMODULE'),
+  ('_colorize', '/usr/lib/python3.14/_colorize.py', 'PYMODULE'),
+  ('_compat_pickle', '/usr/lib/python3.14/_compat_pickle.py', 'PYMODULE'),
+  ('_opcode_metadata', '/usr/lib/python3.14/_opcode_metadata.py', 'PYMODULE'),
+  ('_py_abc', '/usr/lib/python3.14/_py_abc.py', 'PYMODULE'),
+  ('_py_warnings', '/usr/lib/python3.14/_py_warnings.py', 'PYMODULE'),
+  ('_pydatetime', '/usr/lib/python3.14/_pydatetime.py', 'PYMODULE'),
+  ('_pydecimal', '/usr/lib/python3.14/_pydecimal.py', 'PYMODULE'),
+  ('_pyrepl', '/usr/lib/python3.14/_pyrepl/__init__.py', 'PYMODULE'),
+  ('_pyrepl._module_completer',
+   '/usr/lib/python3.14/_pyrepl/_module_completer.py',
+   'PYMODULE'),
+  ('_pyrepl._threading_handler',
+   '/usr/lib/python3.14/_pyrepl/_threading_handler.py',
+   'PYMODULE'),
+  ('_pyrepl.base_eventqueue',
+   '/usr/lib/python3.14/_pyrepl/base_eventqueue.py',
+   'PYMODULE'),
+  ('_pyrepl.commands', '/usr/lib/python3.14/_pyrepl/commands.py', 'PYMODULE'),
+  ('_pyrepl.completing_reader',
+   '/usr/lib/python3.14/_pyrepl/completing_reader.py',
+   'PYMODULE'),
+  ('_pyrepl.console', '/usr/lib/python3.14/_pyrepl/console.py', 'PYMODULE'),
+  ('_pyrepl.fancy_termios',
+   '/usr/lib/python3.14/_pyrepl/fancy_termios.py',
+   'PYMODULE'),
+  ('_pyrepl.historical_reader',
+   '/usr/lib/python3.14/_pyrepl/historical_reader.py',
+   'PYMODULE'),
+  ('_pyrepl.input', '/usr/lib/python3.14/_pyrepl/input.py', 'PYMODULE'),
+  ('_pyrepl.keymap', '/usr/lib/python3.14/_pyrepl/keymap.py', 'PYMODULE'),
+  ('_pyrepl.main', '/usr/lib/python3.14/_pyrepl/main.py', 'PYMODULE'),
+  ('_pyrepl.pager', '/usr/lib/python3.14/_pyrepl/pager.py', 'PYMODULE'),
+  ('_pyrepl.reader', '/usr/lib/python3.14/_pyrepl/reader.py', 'PYMODULE'),
+  ('_pyrepl.readline', '/usr/lib/python3.14/_pyrepl/readline.py', 'PYMODULE'),
+  ('_pyrepl.simple_interact',
+   '/usr/lib/python3.14/_pyrepl/simple_interact.py',
+   'PYMODULE'),
+  ('_pyrepl.terminfo', '/usr/lib/python3.14/_pyrepl/terminfo.py', 'PYMODULE'),
+  ('_pyrepl.trace', '/usr/lib/python3.14/_pyrepl/trace.py', 'PYMODULE'),
+  ('_pyrepl.types', '/usr/lib/python3.14/_pyrepl/types.py', 'PYMODULE'),
+  ('_pyrepl.unix_console',
+   '/usr/lib/python3.14/_pyrepl/unix_console.py',
+   'PYMODULE'),
+  ('_pyrepl.unix_eventqueue',
+   '/usr/lib/python3.14/_pyrepl/unix_eventqueue.py',
+   'PYMODULE'),
+  ('_pyrepl.utils', '/usr/lib/python3.14/_pyrepl/utils.py', 'PYMODULE'),
+  ('_pyrepl.windows_console',
+   '/usr/lib/python3.14/_pyrepl/windows_console.py',
+   'PYMODULE'),
+  ('_pyrepl.windows_eventqueue',
+   '/usr/lib/python3.14/_pyrepl/windows_eventqueue.py',
+   'PYMODULE'),
+  ('_sitebuiltins', '/usr/lib/python3.14/_sitebuiltins.py', 'PYMODULE'),
+  ('_sounddevice',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/_sounddevice.py',
+   'PYMODULE'),
+  ('_soundfile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/_soundfile.py',
+   'PYMODULE'),
+  ('_soundfile_data',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/_soundfile_data/__init__.py',
+   'PYMODULE'),
+  ('_strptime', '/usr/lib/python3.14/_strptime.py', 'PYMODULE'),
+  ('_sysconfigdata__linux_x86_64-linux-gnu',
+   '/usr/lib/python3.14/_sysconfigdata__linux_x86_64-linux-gnu.py',
+   'PYMODULE'),
+  ('_threading_local', '/usr/lib/python3.14/_threading_local.py', 'PYMODULE'),
+  ('aiohappyeyeballs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohappyeyeballs/__init__.py',
+   'PYMODULE'),
+  ('aiohappyeyeballs._staggered',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohappyeyeballs/_staggered.py',
+   'PYMODULE'),
+  ('aiohappyeyeballs.impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohappyeyeballs/impl.py',
+   'PYMODULE'),
+  ('aiohappyeyeballs.types',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohappyeyeballs/types.py',
+   'PYMODULE'),
+  ('aiohappyeyeballs.utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohappyeyeballs/utils.py',
+   'PYMODULE'),
+  ('aiohttp',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/__init__.py',
+   'PYMODULE'),
+  ('aiohttp._cookie_helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_cookie_helpers.py',
+   'PYMODULE'),
+  ('aiohttp._websocket',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/__init__.py',
+   'PYMODULE'),
+  ('aiohttp._websocket.helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/helpers.py',
+   'PYMODULE'),
+  ('aiohttp._websocket.models',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/models.py',
+   'PYMODULE'),
+  ('aiohttp._websocket.reader',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/reader.py',
+   'PYMODULE'),
+  ('aiohttp._websocket.reader_py',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/reader_py.py',
+   'PYMODULE'),
+  ('aiohttp._websocket.writer',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/_websocket/writer.py',
+   'PYMODULE'),
+  ('aiohttp.abc',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/abc.py',
+   'PYMODULE'),
+  ('aiohttp.base_protocol',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/base_protocol.py',
+   'PYMODULE'),
+  ('aiohttp.client',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client.py',
+   'PYMODULE'),
+  ('aiohttp.client_exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_exceptions.py',
+   'PYMODULE'),
+  ('aiohttp.client_middleware_digest_auth',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_middleware_digest_auth.py',
+   'PYMODULE'),
+  ('aiohttp.client_middlewares',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_middlewares.py',
+   'PYMODULE'),
+  ('aiohttp.client_proto',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_proto.py',
+   'PYMODULE'),
+  ('aiohttp.client_reqrep',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_reqrep.py',
+   'PYMODULE'),
+  ('aiohttp.client_ws',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/client_ws.py',
+   'PYMODULE'),
+  ('aiohttp.compression_utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/compression_utils.py',
+   'PYMODULE'),
+  ('aiohttp.connector',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/connector.py',
+   'PYMODULE'),
+  ('aiohttp.cookiejar',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/cookiejar.py',
+   'PYMODULE'),
+  ('aiohttp.formdata',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/formdata.py',
+   'PYMODULE'),
+  ('aiohttp.hdrs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/hdrs.py',
+   'PYMODULE'),
+  ('aiohttp.helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/helpers.py',
+   'PYMODULE'),
+  ('aiohttp.http',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/http.py',
+   'PYMODULE'),
+  ('aiohttp.http_exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/http_exceptions.py',
+   'PYMODULE'),
+  ('aiohttp.http_parser',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/http_parser.py',
+   'PYMODULE'),
+  ('aiohttp.http_websocket',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/http_websocket.py',
+   'PYMODULE'),
+  ('aiohttp.http_writer',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/http_writer.py',
+   'PYMODULE'),
+  ('aiohttp.log',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/log.py',
+   'PYMODULE'),
+  ('aiohttp.multipart',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/multipart.py',
+   'PYMODULE'),
+  ('aiohttp.payload',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/payload.py',
+   'PYMODULE'),
+  ('aiohttp.payload_streamer',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/payload_streamer.py',
+   'PYMODULE'),
+  ('aiohttp.resolver',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/resolver.py',
+   'PYMODULE'),
+  ('aiohttp.streams',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/streams.py',
+   'PYMODULE'),
+  ('aiohttp.tcp_helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/tcp_helpers.py',
+   'PYMODULE'),
+  ('aiohttp.tracing',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/tracing.py',
+   'PYMODULE'),
+  ('aiohttp.typedefs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/typedefs.py',
+   'PYMODULE'),
+  ('aiohttp.web',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web.py',
+   'PYMODULE'),
+  ('aiohttp.web_app',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_app.py',
+   'PYMODULE'),
+  ('aiohttp.web_exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_exceptions.py',
+   'PYMODULE'),
+  ('aiohttp.web_fileresponse',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_fileresponse.py',
+   'PYMODULE'),
+  ('aiohttp.web_log',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_log.py',
+   'PYMODULE'),
+  ('aiohttp.web_middlewares',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_middlewares.py',
+   'PYMODULE'),
+  ('aiohttp.web_protocol',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_protocol.py',
+   'PYMODULE'),
+  ('aiohttp.web_request',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_request.py',
+   'PYMODULE'),
+  ('aiohttp.web_response',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_response.py',
+   'PYMODULE'),
+  ('aiohttp.web_routedef',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_routedef.py',
+   'PYMODULE'),
+  ('aiohttp.web_runner',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_runner.py',
+   'PYMODULE'),
+  ('aiohttp.web_server',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_server.py',
+   'PYMODULE'),
+  ('aiohttp.web_urldispatcher',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_urldispatcher.py',
+   'PYMODULE'),
+  ('aiohttp.web_ws',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/web_ws.py',
+   'PYMODULE'),
+  ('aiohttp.worker',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiohttp/worker.py',
+   'PYMODULE'),
+  ('aiosignal',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/aiosignal/__init__.py',
+   'PYMODULE'),
+  ('annotationlib', '/usr/lib/python3.14/annotationlib.py', 'PYMODULE'),
+  ('argparse', '/usr/lib/python3.14/argparse.py', 'PYMODULE'),
+  ('ast', '/usr/lib/python3.14/ast.py', 'PYMODULE'),
+  ('asyncio', '/usr/lib/python3.14/asyncio/__init__.py', 'PYMODULE'),
+  ('asyncio.base_events',
+   '/usr/lib/python3.14/asyncio/base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   '/usr/lib/python3.14/asyncio/base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   '/usr/lib/python3.14/asyncio/base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   '/usr/lib/python3.14/asyncio/base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants', '/usr/lib/python3.14/asyncio/constants.py', 'PYMODULE'),
+  ('asyncio.coroutines',
+   '/usr/lib/python3.14/asyncio/coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events', '/usr/lib/python3.14/asyncio/events.py', 'PYMODULE'),
+  ('asyncio.exceptions',
+   '/usr/lib/python3.14/asyncio/exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   '/usr/lib/python3.14/asyncio/format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures', '/usr/lib/python3.14/asyncio/futures.py', 'PYMODULE'),
+  ('asyncio.graph', '/usr/lib/python3.14/asyncio/graph.py', 'PYMODULE'),
+  ('asyncio.locks', '/usr/lib/python3.14/asyncio/locks.py', 'PYMODULE'),
+  ('asyncio.log', '/usr/lib/python3.14/asyncio/log.py', 'PYMODULE'),
+  ('asyncio.mixins', '/usr/lib/python3.14/asyncio/mixins.py', 'PYMODULE'),
+  ('asyncio.proactor_events',
+   '/usr/lib/python3.14/asyncio/proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols', '/usr/lib/python3.14/asyncio/protocols.py', 'PYMODULE'),
+  ('asyncio.queues', '/usr/lib/python3.14/asyncio/queues.py', 'PYMODULE'),
+  ('asyncio.runners', '/usr/lib/python3.14/asyncio/runners.py', 'PYMODULE'),
+  ('asyncio.selector_events',
+   '/usr/lib/python3.14/asyncio/selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto', '/usr/lib/python3.14/asyncio/sslproto.py', 'PYMODULE'),
+  ('asyncio.staggered', '/usr/lib/python3.14/asyncio/staggered.py', 'PYMODULE'),
+  ('asyncio.streams', '/usr/lib/python3.14/asyncio/streams.py', 'PYMODULE'),
+  ('asyncio.subprocess',
+   '/usr/lib/python3.14/asyncio/subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   '/usr/lib/python3.14/asyncio/taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks', '/usr/lib/python3.14/asyncio/tasks.py', 'PYMODULE'),
+  ('asyncio.threads', '/usr/lib/python3.14/asyncio/threads.py', 'PYMODULE'),
+  ('asyncio.timeouts', '/usr/lib/python3.14/asyncio/timeouts.py', 'PYMODULE'),
+  ('asyncio.transports',
+   '/usr/lib/python3.14/asyncio/transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock', '/usr/lib/python3.14/asyncio/trsock.py', 'PYMODULE'),
+  ('asyncio.unix_events',
+   '/usr/lib/python3.14/asyncio/unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   '/usr/lib/python3.14/asyncio/windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   '/usr/lib/python3.14/asyncio/windows_utils.py',
+   'PYMODULE'),
+  ('attr',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/__init__.py',
+   'PYMODULE'),
+  ('attr._cmp',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_cmp.py',
+   'PYMODULE'),
+  ('attr._compat',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_compat.py',
+   'PYMODULE'),
+  ('attr._config',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_config.py',
+   'PYMODULE'),
+  ('attr._funcs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_funcs.py',
+   'PYMODULE'),
+  ('attr._make',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_make.py',
+   'PYMODULE'),
+  ('attr._next_gen',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_next_gen.py',
+   'PYMODULE'),
+  ('attr._version_info',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/_version_info.py',
+   'PYMODULE'),
+  ('attr.converters',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/converters.py',
+   'PYMODULE'),
+  ('attr.exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/exceptions.py',
+   'PYMODULE'),
+  ('attr.filters',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/filters.py',
+   'PYMODULE'),
+  ('attr.setters',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/setters.py',
+   'PYMODULE'),
+  ('attr.validators',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/attr/validators.py',
+   'PYMODULE'),
+  ('audioop',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/audioop/__init__.py',
+   'PYMODULE'),
+  ('base64', '/usr/lib/python3.14/base64.py', 'PYMODULE'),
+  ('bdb', '/usr/lib/python3.14/bdb.py', 'PYMODULE'),
+  ('bisect', '/usr/lib/python3.14/bisect.py', 'PYMODULE'),
+  ('bz2', '/usr/lib/python3.14/bz2.py', 'PYMODULE'),
+  ('calendar', '/usr/lib/python3.14/calendar.py', 'PYMODULE'),
+  ('client',
+   '/home/grvns/Documents/Github Repo/Discord Bot/client.py',
+   'PYMODULE'),
+  ('cmd', '/usr/lib/python3.14/cmd.py', 'PYMODULE'),
+  ('code', '/usr/lib/python3.14/code.py', 'PYMODULE'),
+  ('codeop', '/usr/lib/python3.14/codeop.py', 'PYMODULE'),
+  ('colorsys', '/usr/lib/python3.14/colorsys.py', 'PYMODULE'),
+  ('compression', '/usr/lib/python3.14/compression/__init__.py', 'PYMODULE'),
+  ('compression._common',
+   '/usr/lib/python3.14/compression/_common/__init__.py',
+   'PYMODULE'),
+  ('compression._common._streams',
+   '/usr/lib/python3.14/compression/_common/_streams.py',
+   'PYMODULE'),
+  ('compression.zstd',
+   '/usr/lib/python3.14/compression/zstd/__init__.py',
+   'PYMODULE'),
+  ('compression.zstd._zstdfile',
+   '/usr/lib/python3.14/compression/zstd/_zstdfile.py',
+   'PYMODULE'),
+  ('concurrent', '/usr/lib/python3.14/concurrent/__init__.py', 'PYMODULE'),
+  ('concurrent.futures',
+   '/usr/lib/python3.14/concurrent/futures/__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   '/usr/lib/python3.14/concurrent/futures/_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.interpreter',
+   '/usr/lib/python3.14/concurrent/futures/interpreter.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   '/usr/lib/python3.14/concurrent/futures/process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   '/usr/lib/python3.14/concurrent/futures/thread.py',
+   'PYMODULE'),
+  ('concurrent.interpreters',
+   '/usr/lib/python3.14/concurrent/interpreters/__init__.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._crossinterp',
+   '/usr/lib/python3.14/concurrent/interpreters/_crossinterp.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._queues',
+   '/usr/lib/python3.14/concurrent/interpreters/_queues.py',
+   'PYMODULE'),
+  ('contextlib', '/usr/lib/python3.14/contextlib.py', 'PYMODULE'),
+  ('contextvars', '/usr/lib/python3.14/contextvars.py', 'PYMODULE'),
+  ('copy', '/usr/lib/python3.14/copy.py', 'PYMODULE'),
+  ('cryptography',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/__init__.py',
+   'PYMODULE'),
+  ('cryptography.__about__',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/__about__.py',
+   'PYMODULE'),
+  ('cryptography.exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/exceptions.py',
+   'PYMODULE'),
+  ('cryptography.hazmat',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat._oid',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/_oid.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.backends',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/backends/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.backends.openssl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/backends/openssl/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.backends.openssl.backend',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/backends/openssl/backend.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.bindings',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.bindings.openssl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/openssl/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.bindings.openssl._conditional',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/openssl/_conditional.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.bindings.openssl.binding',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/openssl/binding.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.decrepit',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/decrepit/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.decrepit.ciphers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/decrepit/ciphers/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.decrepit.ciphers.algorithms',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/decrepit/ciphers/algorithms.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.decrepit.ciphers.modes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/decrepit/ciphers/modes.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives._asymmetric',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/_asymmetric.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives._cipheralgorithm',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/_cipheralgorithm.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives._modes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/_modes.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives._serialization',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/_serialization.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.asymmetric',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/asymmetric/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.asymmetric.ec',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/asymmetric/ec.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.asymmetric.padding',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/asymmetric/padding.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.asymmetric.rsa',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/asymmetric/rsa.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.asymmetric.utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/asymmetric/utils.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.ciphers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/ciphers/__init__.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.ciphers.aead',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/ciphers/aead.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.ciphers.algorithms',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/ciphers/algorithms.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.ciphers.base',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/ciphers/base.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.ciphers.modes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/ciphers/modes.py',
+   'PYMODULE'),
+  ('cryptography.hazmat.primitives.hashes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/hazmat/primitives/hashes.py',
+   'PYMODULE'),
+  ('cryptography.utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/cryptography/utils.py',
+   'PYMODULE'),
+  ('csv', '/usr/lib/python3.14/csv.py', 'PYMODULE'),
+  ('ctypes', '/usr/lib/python3.14/ctypes/__init__.py', 'PYMODULE'),
+  ('ctypes._aix', '/usr/lib/python3.14/ctypes/_aix.py', 'PYMODULE'),
+  ('ctypes._endian', '/usr/lib/python3.14/ctypes/_endian.py', 'PYMODULE'),
+  ('ctypes._layout', '/usr/lib/python3.14/ctypes/_layout.py', 'PYMODULE'),
+  ('ctypes.util', '/usr/lib/python3.14/ctypes/util.py', 'PYMODULE'),
+  ('ctypes.wintypes', '/usr/lib/python3.14/ctypes/wintypes.py', 'PYMODULE'),
+  ('dataclasses', '/usr/lib/python3.14/dataclasses.py', 'PYMODULE'),
+  ('datetime', '/usr/lib/python3.14/datetime.py', 'PYMODULE'),
+  ('decimal', '/usr/lib/python3.14/decimal.py', 'PYMODULE'),
+  ('difflib', '/usr/lib/python3.14/difflib.py', 'PYMODULE'),
+  ('dis', '/usr/lib/python3.14/dis.py', 'PYMODULE'),
+  ('discord',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/__init__.py',
+   'PYMODULE'),
+  ('discord._types',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/_types.py',
+   'PYMODULE'),
+  ('discord.abc',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/abc.py',
+   'PYMODULE'),
+  ('discord.activity',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/activity.py',
+   'PYMODULE'),
+  ('discord.app_commands',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/__init__.py',
+   'PYMODULE'),
+  ('discord.app_commands.checks',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/checks.py',
+   'PYMODULE'),
+  ('discord.app_commands.commands',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/commands.py',
+   'PYMODULE'),
+  ('discord.app_commands.errors',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/errors.py',
+   'PYMODULE'),
+  ('discord.app_commands.installs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/installs.py',
+   'PYMODULE'),
+  ('discord.app_commands.models',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/models.py',
+   'PYMODULE'),
+  ('discord.app_commands.namespace',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/namespace.py',
+   'PYMODULE'),
+  ('discord.app_commands.transformers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/transformers.py',
+   'PYMODULE'),
+  ('discord.app_commands.translator',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/translator.py',
+   'PYMODULE'),
+  ('discord.app_commands.tree',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/app_commands/tree.py',
+   'PYMODULE'),
+  ('discord.appinfo',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/appinfo.py',
+   'PYMODULE'),
+  ('discord.asset',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/asset.py',
+   'PYMODULE'),
+  ('discord.audit_logs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/audit_logs.py',
+   'PYMODULE'),
+  ('discord.automod',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/automod.py',
+   'PYMODULE'),
+  ('discord.backoff',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/backoff.py',
+   'PYMODULE'),
+  ('discord.channel',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/channel.py',
+   'PYMODULE'),
+  ('discord.client',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/client.py',
+   'PYMODULE'),
+  ('discord.collectible',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/collectible.py',
+   'PYMODULE'),
+  ('discord.colour',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/colour.py',
+   'PYMODULE'),
+  ('discord.components',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/components.py',
+   'PYMODULE'),
+  ('discord.context_managers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/context_managers.py',
+   'PYMODULE'),
+  ('discord.embeds',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/embeds.py',
+   'PYMODULE'),
+  ('discord.emoji',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/emoji.py',
+   'PYMODULE'),
+  ('discord.enums',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/enums.py',
+   'PYMODULE'),
+  ('discord.errors',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/errors.py',
+   'PYMODULE'),
+  ('discord.ext', '-', 'PYMODULE'),
+  ('discord.ext.commands',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/__init__.py',
+   'PYMODULE'),
+  ('discord.ext.commands._types',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/_types.py',
+   'PYMODULE'),
+  ('discord.ext.commands.bot',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/bot.py',
+   'PYMODULE'),
+  ('discord.ext.commands.cog',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/cog.py',
+   'PYMODULE'),
+  ('discord.ext.commands.context',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/context.py',
+   'PYMODULE'),
+  ('discord.ext.commands.converter',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/converter.py',
+   'PYMODULE'),
+  ('discord.ext.commands.cooldowns',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/cooldowns.py',
+   'PYMODULE'),
+  ('discord.ext.commands.core',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/core.py',
+   'PYMODULE'),
+  ('discord.ext.commands.errors',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/errors.py',
+   'PYMODULE'),
+  ('discord.ext.commands.flags',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/flags.py',
+   'PYMODULE'),
+  ('discord.ext.commands.help',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/help.py',
+   'PYMODULE'),
+  ('discord.ext.commands.hybrid',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/hybrid.py',
+   'PYMODULE'),
+  ('discord.ext.commands.parameters',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/parameters.py',
+   'PYMODULE'),
+  ('discord.ext.commands.view',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ext/commands/view.py',
+   'PYMODULE'),
+  ('discord.file',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/file.py',
+   'PYMODULE'),
+  ('discord.flags',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/flags.py',
+   'PYMODULE'),
+  ('discord.gateway',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/gateway.py',
+   'PYMODULE'),
+  ('discord.guild',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/guild.py',
+   'PYMODULE'),
+  ('discord.http',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/http.py',
+   'PYMODULE'),
+  ('discord.integrations',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/integrations.py',
+   'PYMODULE'),
+  ('discord.interactions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/interactions.py',
+   'PYMODULE'),
+  ('discord.invite',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/invite.py',
+   'PYMODULE'),
+  ('discord.member',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/member.py',
+   'PYMODULE'),
+  ('discord.mentions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/mentions.py',
+   'PYMODULE'),
+  ('discord.message',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/message.py',
+   'PYMODULE'),
+  ('discord.mixins',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/mixins.py',
+   'PYMODULE'),
+  ('discord.object',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/object.py',
+   'PYMODULE'),
+  ('discord.oggparse',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/oggparse.py',
+   'PYMODULE'),
+  ('discord.onboarding',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/onboarding.py',
+   'PYMODULE'),
+  ('discord.opus',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/opus.py',
+   'PYMODULE'),
+  ('discord.partial_emoji',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/partial_emoji.py',
+   'PYMODULE'),
+  ('discord.permissions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/permissions.py',
+   'PYMODULE'),
+  ('discord.player',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/player.py',
+   'PYMODULE'),
+  ('discord.poll',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/poll.py',
+   'PYMODULE'),
+  ('discord.presences',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/presences.py',
+   'PYMODULE'),
+  ('discord.primary_guild',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/primary_guild.py',
+   'PYMODULE'),
+  ('discord.raw_models',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/raw_models.py',
+   'PYMODULE'),
+  ('discord.reaction',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/reaction.py',
+   'PYMODULE'),
+  ('discord.role',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/role.py',
+   'PYMODULE'),
+  ('discord.scheduled_event',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/scheduled_event.py',
+   'PYMODULE'),
+  ('discord.shard',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/shard.py',
+   'PYMODULE'),
+  ('discord.sku',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/sku.py',
+   'PYMODULE'),
+  ('discord.soundboard',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/soundboard.py',
+   'PYMODULE'),
+  ('discord.stage_instance',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/stage_instance.py',
+   'PYMODULE'),
+  ('discord.state',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/state.py',
+   'PYMODULE'),
+  ('discord.sticker',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/sticker.py',
+   'PYMODULE'),
+  ('discord.subscription',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/subscription.py',
+   'PYMODULE'),
+  ('discord.team',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/team.py',
+   'PYMODULE'),
+  ('discord.template',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/template.py',
+   'PYMODULE'),
+  ('discord.threads',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/threads.py',
+   'PYMODULE'),
+  ('discord.types',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/__init__.py',
+   'PYMODULE'),
+  ('discord.types.activity',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/activity.py',
+   'PYMODULE'),
+  ('discord.types.appinfo',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/appinfo.py',
+   'PYMODULE'),
+  ('discord.types.audit_log',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/audit_log.py',
+   'PYMODULE'),
+  ('discord.types.automod',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/automod.py',
+   'PYMODULE'),
+  ('discord.types.channel',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/channel.py',
+   'PYMODULE'),
+  ('discord.types.command',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/command.py',
+   'PYMODULE'),
+  ('discord.types.components',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/components.py',
+   'PYMODULE'),
+  ('discord.types.embed',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/embed.py',
+   'PYMODULE'),
+  ('discord.types.emoji',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/emoji.py',
+   'PYMODULE'),
+  ('discord.types.gateway',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/gateway.py',
+   'PYMODULE'),
+  ('discord.types.guild',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/guild.py',
+   'PYMODULE'),
+  ('discord.types.integration',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/integration.py',
+   'PYMODULE'),
+  ('discord.types.interactions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/interactions.py',
+   'PYMODULE'),
+  ('discord.types.invite',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/invite.py',
+   'PYMODULE'),
+  ('discord.types.member',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/member.py',
+   'PYMODULE'),
+  ('discord.types.message',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/message.py',
+   'PYMODULE'),
+  ('discord.types.onboarding',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/onboarding.py',
+   'PYMODULE'),
+  ('discord.types.poll',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/poll.py',
+   'PYMODULE'),
+  ('discord.types.role',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/role.py',
+   'PYMODULE'),
+  ('discord.types.scheduled_event',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/scheduled_event.py',
+   'PYMODULE'),
+  ('discord.types.sku',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/sku.py',
+   'PYMODULE'),
+  ('discord.types.snowflake',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/snowflake.py',
+   'PYMODULE'),
+  ('discord.types.soundboard',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/soundboard.py',
+   'PYMODULE'),
+  ('discord.types.sticker',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/sticker.py',
+   'PYMODULE'),
+  ('discord.types.subscription',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/subscription.py',
+   'PYMODULE'),
+  ('discord.types.team',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/team.py',
+   'PYMODULE'),
+  ('discord.types.template',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/template.py',
+   'PYMODULE'),
+  ('discord.types.threads',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/threads.py',
+   'PYMODULE'),
+  ('discord.types.user',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/user.py',
+   'PYMODULE'),
+  ('discord.types.voice',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/voice.py',
+   'PYMODULE'),
+  ('discord.types.webhook',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/webhook.py',
+   'PYMODULE'),
+  ('discord.types.welcome_screen',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/welcome_screen.py',
+   'PYMODULE'),
+  ('discord.types.widget',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/types/widget.py',
+   'PYMODULE'),
+  ('discord.ui',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/__init__.py',
+   'PYMODULE'),
+  ('discord.ui.action_row',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/action_row.py',
+   'PYMODULE'),
+  ('discord.ui.button',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/button.py',
+   'PYMODULE'),
+  ('discord.ui.checkbox',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/checkbox.py',
+   'PYMODULE'),
+  ('discord.ui.container',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/container.py',
+   'PYMODULE'),
+  ('discord.ui.dynamic',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/dynamic.py',
+   'PYMODULE'),
+  ('discord.ui.file',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/file.py',
+   'PYMODULE'),
+  ('discord.ui.file_upload',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/file_upload.py',
+   'PYMODULE'),
+  ('discord.ui.item',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/item.py',
+   'PYMODULE'),
+  ('discord.ui.label',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/label.py',
+   'PYMODULE'),
+  ('discord.ui.media_gallery',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/media_gallery.py',
+   'PYMODULE'),
+  ('discord.ui.modal',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/modal.py',
+   'PYMODULE'),
+  ('discord.ui.radio',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/radio.py',
+   'PYMODULE'),
+  ('discord.ui.section',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/section.py',
+   'PYMODULE'),
+  ('discord.ui.select',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/select.py',
+   'PYMODULE'),
+  ('discord.ui.separator',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/separator.py',
+   'PYMODULE'),
+  ('discord.ui.text_display',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/text_display.py',
+   'PYMODULE'),
+  ('discord.ui.text_input',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/text_input.py',
+   'PYMODULE'),
+  ('discord.ui.thumbnail',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/thumbnail.py',
+   'PYMODULE'),
+  ('discord.ui.view',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/ui/view.py',
+   'PYMODULE'),
+  ('discord.user',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/user.py',
+   'PYMODULE'),
+  ('discord.utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/utils.py',
+   'PYMODULE'),
+  ('discord.voice_client',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/voice_client.py',
+   'PYMODULE'),
+  ('discord.voice_state',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/voice_state.py',
+   'PYMODULE'),
+  ('discord.webhook',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/webhook/__init__.py',
+   'PYMODULE'),
+  ('discord.webhook.async_',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/webhook/async_.py',
+   'PYMODULE'),
+  ('discord.webhook.sync',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/webhook/sync.py',
+   'PYMODULE'),
+  ('discord.welcome_screen',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/welcome_screen.py',
+   'PYMODULE'),
+  ('discord.widget',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/discord/widget.py',
+   'PYMODULE'),
+  ('doctest', '/usr/lib/python3.14/doctest.py', 'PYMODULE'),
+  ('dotenv',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/dotenv/__init__.py',
+   'PYMODULE'),
+  ('dotenv.ipython',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/dotenv/ipython.py',
+   'PYMODULE'),
+  ('dotenv.main',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/dotenv/main.py',
+   'PYMODULE'),
+  ('dotenv.parser',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/dotenv/parser.py',
+   'PYMODULE'),
+  ('dotenv.variables',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/dotenv/variables.py',
+   'PYMODULE'),
+  ('email', '/usr/lib/python3.14/email/__init__.py', 'PYMODULE'),
+  ('email._encoded_words',
+   '/usr/lib/python3.14/email/_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   '/usr/lib/python3.14/email/_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr', '/usr/lib/python3.14/email/_parseaddr.py', 'PYMODULE'),
+  ('email._policybase', '/usr/lib/python3.14/email/_policybase.py', 'PYMODULE'),
+  ('email.base64mime', '/usr/lib/python3.14/email/base64mime.py', 'PYMODULE'),
+  ('email.charset', '/usr/lib/python3.14/email/charset.py', 'PYMODULE'),
+  ('email.contentmanager',
+   '/usr/lib/python3.14/email/contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders', '/usr/lib/python3.14/email/encoders.py', 'PYMODULE'),
+  ('email.errors', '/usr/lib/python3.14/email/errors.py', 'PYMODULE'),
+  ('email.feedparser', '/usr/lib/python3.14/email/feedparser.py', 'PYMODULE'),
+  ('email.generator', '/usr/lib/python3.14/email/generator.py', 'PYMODULE'),
+  ('email.header', '/usr/lib/python3.14/email/header.py', 'PYMODULE'),
+  ('email.headerregistry',
+   '/usr/lib/python3.14/email/headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators', '/usr/lib/python3.14/email/iterators.py', 'PYMODULE'),
+  ('email.message', '/usr/lib/python3.14/email/message.py', 'PYMODULE'),
+  ('email.parser', '/usr/lib/python3.14/email/parser.py', 'PYMODULE'),
+  ('email.policy', '/usr/lib/python3.14/email/policy.py', 'PYMODULE'),
+  ('email.quoprimime', '/usr/lib/python3.14/email/quoprimime.py', 'PYMODULE'),
+  ('email.utils', '/usr/lib/python3.14/email/utils.py', 'PYMODULE'),
+  ('fileinput', '/usr/lib/python3.14/fileinput.py', 'PYMODULE'),
+  ('fnmatch', '/usr/lib/python3.14/fnmatch.py', 'PYMODULE'),
+  ('fractions', '/usr/lib/python3.14/fractions.py', 'PYMODULE'),
+  ('frozenlist',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/frozenlist/__init__.py',
+   'PYMODULE'),
+  ('ftplib', '/usr/lib/python3.14/ftplib.py', 'PYMODULE'),
+  ('getopt', '/usr/lib/python3.14/getopt.py', 'PYMODULE'),
+  ('gettext', '/usr/lib/python3.14/gettext.py', 'PYMODULE'),
+  ('glob', '/usr/lib/python3.14/glob.py', 'PYMODULE'),
+  ('gzip', '/usr/lib/python3.14/gzip.py', 'PYMODULE'),
+  ('hashlib', '/usr/lib/python3.14/hashlib.py', 'PYMODULE'),
+  ('hmac', '/usr/lib/python3.14/hmac.py', 'PYMODULE'),
+  ('html', '/usr/lib/python3.14/html/__init__.py', 'PYMODULE'),
+  ('html.entities', '/usr/lib/python3.14/html/entities.py', 'PYMODULE'),
+  ('http', '/usr/lib/python3.14/http/__init__.py', 'PYMODULE'),
+  ('http.client', '/usr/lib/python3.14/http/client.py', 'PYMODULE'),
+  ('http.cookiejar', '/usr/lib/python3.14/http/cookiejar.py', 'PYMODULE'),
+  ('http.cookies', '/usr/lib/python3.14/http/cookies.py', 'PYMODULE'),
+  ('http.server', '/usr/lib/python3.14/http/server.py', 'PYMODULE'),
+  ('idna',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/__init__.py',
+   'PYMODULE'),
+  ('idna.core',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/core.py',
+   'PYMODULE'),
+  ('idna.idnadata',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/idnadata.py',
+   'PYMODULE'),
+  ('idna.intranges',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/intranges.py',
+   'PYMODULE'),
+  ('idna.package_data',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/package_data.py',
+   'PYMODULE'),
+  ('idna.uts46data',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/idna/uts46data.py',
+   'PYMODULE'),
+  ('importlib', '/usr/lib/python3.14/importlib/__init__.py', 'PYMODULE'),
+  ('importlib._abc', '/usr/lib/python3.14/importlib/_abc.py', 'PYMODULE'),
+  ('importlib._bootstrap',
+   '/usr/lib/python3.14/importlib/_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   '/usr/lib/python3.14/importlib/_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc', '/usr/lib/python3.14/importlib/abc.py', 'PYMODULE'),
+  ('importlib.machinery',
+   '/usr/lib/python3.14/importlib/machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   '/usr/lib/python3.14/importlib/metadata/__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   '/usr/lib/python3.14/importlib/metadata/_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   '/usr/lib/python3.14/importlib/metadata/_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   '/usr/lib/python3.14/importlib/metadata/_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   '/usr/lib/python3.14/importlib/metadata/_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   '/usr/lib/python3.14/importlib/metadata/_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   '/usr/lib/python3.14/importlib/metadata/_text.py',
+   'PYMODULE'),
+  ('importlib.readers', '/usr/lib/python3.14/importlib/readers.py', 'PYMODULE'),
+  ('importlib.resources',
+   '/usr/lib/python3.14/importlib/resources/__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   '/usr/lib/python3.14/importlib/resources/_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   '/usr/lib/python3.14/importlib/resources/_common.py',
+   'PYMODULE'),
+  ('importlib.resources._functional',
+   '/usr/lib/python3.14/importlib/resources/_functional.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   '/usr/lib/python3.14/importlib/resources/_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   '/usr/lib/python3.14/importlib/resources/abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   '/usr/lib/python3.14/importlib/resources/readers.py',
+   'PYMODULE'),
+  ('importlib.util', '/usr/lib/python3.14/importlib/util.py', 'PYMODULE'),
+  ('inspect', '/usr/lib/python3.14/inspect.py', 'PYMODULE'),
+  ('ipaddress', '/usr/lib/python3.14/ipaddress.py', 'PYMODULE'),
+  ('json', '/usr/lib/python3.14/json/__init__.py', 'PYMODULE'),
+  ('json.decoder', '/usr/lib/python3.14/json/decoder.py', 'PYMODULE'),
+  ('json.encoder', '/usr/lib/python3.14/json/encoder.py', 'PYMODULE'),
+  ('json.scanner', '/usr/lib/python3.14/json/scanner.py', 'PYMODULE'),
+  ('logging', '/usr/lib/python3.14/logging/__init__.py', 'PYMODULE'),
+  ('lzma', '/usr/lib/python3.14/lzma.py', 'PYMODULE'),
+  ('mimetypes', '/usr/lib/python3.14/mimetypes.py', 'PYMODULE'),
+  ('multidict',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/multidict/__init__.py',
+   'PYMODULE'),
+  ('multidict._abc',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/multidict/_abc.py',
+   'PYMODULE'),
+  ('multidict._compat',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/multidict/_compat.py',
+   'PYMODULE'),
+  ('multidict._multidict_py',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/multidict/_multidict_py.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   '/usr/lib/python3.14/multiprocessing/__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   '/usr/lib/python3.14/multiprocessing/connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   '/usr/lib/python3.14/multiprocessing/context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   '/usr/lib/python3.14/multiprocessing/dummy/__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   '/usr/lib/python3.14/multiprocessing/dummy/connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   '/usr/lib/python3.14/multiprocessing/forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   '/usr/lib/python3.14/multiprocessing/heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   '/usr/lib/python3.14/multiprocessing/managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   '/usr/lib/python3.14/multiprocessing/pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   '/usr/lib/python3.14/multiprocessing/popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   '/usr/lib/python3.14/multiprocessing/popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   '/usr/lib/python3.14/multiprocessing/popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   '/usr/lib/python3.14/multiprocessing/popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   '/usr/lib/python3.14/multiprocessing/process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   '/usr/lib/python3.14/multiprocessing/queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   '/usr/lib/python3.14/multiprocessing/reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   '/usr/lib/python3.14/multiprocessing/resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   '/usr/lib/python3.14/multiprocessing/resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   '/usr/lib/python3.14/multiprocessing/shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   '/usr/lib/python3.14/multiprocessing/sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   '/usr/lib/python3.14/multiprocessing/spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   '/usr/lib/python3.14/multiprocessing/synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   '/usr/lib/python3.14/multiprocessing/util.py',
+   'PYMODULE'),
+  ('netrc', '/usr/lib/python3.14/netrc.py', 'PYMODULE'),
+  ('numbers', '/usr/lib/python3.14/numbers.py', 'PYMODULE'),
+  ('numpy',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_internal.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_core/umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_typing/_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_utils/__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._conversions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_utils/_conversions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/_utils/_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/char/__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/core/__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/core/_utils.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ctypeslib/__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ctypeslib/_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/_backends/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/_backends/_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/_backends/_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/f2py/use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/fft/__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/fft/_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/fft/_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/lib/stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/linalg/__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ma/__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ma/core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ma/extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/ma/mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/matrixlib/__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/matrixlib/defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/polynomial/polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/random/__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/random/_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/rec/__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/strings/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/testing/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/testing/_private/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/testing/_private/extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/testing/_private/utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/testing/overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/typing/__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/numpy/version.py',
+   'PYMODULE'),
+  ('opcode', '/usr/lib/python3.14/opcode.py', 'PYMODULE'),
+  ('pathlib', '/usr/lib/python3.14/pathlib/__init__.py', 'PYMODULE'),
+  ('pathlib._os', '/usr/lib/python3.14/pathlib/_os.py', 'PYMODULE'),
+  ('pdb', '/usr/lib/python3.14/pdb.py', 'PYMODULE'),
+  ('pickle', '/usr/lib/python3.14/pickle.py', 'PYMODULE'),
+  ('pkgutil', '/usr/lib/python3.14/pkgutil.py', 'PYMODULE'),
+  ('platform', '/usr/lib/python3.14/platform.py', 'PYMODULE'),
+  ('pprint', '/usr/lib/python3.14/pprint.py', 'PYMODULE'),
+  ('propcache',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/propcache/__init__.py',
+   'PYMODULE'),
+  ('propcache._helpers',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/propcache/_helpers.py',
+   'PYMODULE'),
+  ('propcache._helpers_py',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/propcache/_helpers_py.py',
+   'PYMODULE'),
+  ('propcache.api',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/propcache/api.py',
+   'PYMODULE'),
+  ('py_compile', '/usr/lib/python3.14/py_compile.py', 'PYMODULE'),
+  ('pydoc', '/usr/lib/python3.14/pydoc.py', 'PYMODULE'),
+  ('pydoc_data', '/usr/lib/python3.14/pydoc_data/__init__.py', 'PYMODULE'),
+  ('pydoc_data.module_docs',
+   '/usr/lib/python3.14/pydoc_data/module_docs.py',
+   'PYMODULE'),
+  ('pydoc_data.topics', '/usr/lib/python3.14/pydoc_data/topics.py', 'PYMODULE'),
+  ('queue', '/usr/lib/python3.14/queue.py', 'PYMODULE'),
+  ('quopri', '/usr/lib/python3.14/quopri.py', 'PYMODULE'),
+  ('random', '/usr/lib/python3.14/random.py', 'PYMODULE'),
+  ('rlcompleter', '/usr/lib/python3.14/rlcompleter.py', 'PYMODULE'),
+  ('runpy', '/usr/lib/python3.14/runpy.py', 'PYMODULE'),
+  ('secrets', '/usr/lib/python3.14/secrets.py', 'PYMODULE'),
+  ('selectors', '/usr/lib/python3.14/selectors.py', 'PYMODULE'),
+  ('shlex', '/usr/lib/python3.14/shlex.py', 'PYMODULE'),
+  ('shutil', '/usr/lib/python3.14/shutil.py', 'PYMODULE'),
+  ('signal', '/usr/lib/python3.14/signal.py', 'PYMODULE'),
+  ('site', '/usr/lib/python3.14/site.py', 'PYMODULE'),
+  ('sitecustomize', '/usr/lib/python3.14/sitecustomize.py', 'PYMODULE'),
+  ('socket', '/usr/lib/python3.14/socket.py', 'PYMODULE'),
+  ('socketserver', '/usr/lib/python3.14/socketserver.py', 'PYMODULE'),
+  ('sounddevice',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/sounddevice.py',
+   'PYMODULE'),
+  ('soundfile',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/soundfile.py',
+   'PYMODULE'),
+  ('ssl', '/usr/lib/python3.14/ssl.py', 'PYMODULE'),
+  ('statistics', '/usr/lib/python3.14/statistics.py', 'PYMODULE'),
+  ('string', '/usr/lib/python3.14/string/__init__.py', 'PYMODULE'),
+  ('stringprep', '/usr/lib/python3.14/stringprep.py', 'PYMODULE'),
+  ('subprocess', '/usr/lib/python3.14/subprocess.py', 'PYMODULE'),
+  ('sysconfig', '/usr/lib/python3.14/sysconfig/__init__.py', 'PYMODULE'),
+  ('tarfile', '/usr/lib/python3.14/tarfile.py', 'PYMODULE'),
+  ('tempfile', '/usr/lib/python3.14/tempfile.py', 'PYMODULE'),
+  ('textwrap', '/usr/lib/python3.14/textwrap.py', 'PYMODULE'),
+  ('threading', '/usr/lib/python3.14/threading.py', 'PYMODULE'),
+  ('token', '/usr/lib/python3.14/token.py', 'PYMODULE'),
+  ('tokenize', '/usr/lib/python3.14/tokenize.py', 'PYMODULE'),
+  ('tracemalloc', '/usr/lib/python3.14/tracemalloc.py', 'PYMODULE'),
+  ('tty', '/usr/lib/python3.14/tty.py', 'PYMODULE'),
+  ('typing', '/usr/lib/python3.14/typing.py', 'PYMODULE'),
+  ('typing_extensions',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/typing_extensions.py',
+   'PYMODULE'),
+  ('unittest', '/usr/lib/python3.14/unittest/__init__.py', 'PYMODULE'),
+  ('unittest._log', '/usr/lib/python3.14/unittest/_log.py', 'PYMODULE'),
+  ('unittest.async_case',
+   '/usr/lib/python3.14/unittest/async_case.py',
+   'PYMODULE'),
+  ('unittest.case', '/usr/lib/python3.14/unittest/case.py', 'PYMODULE'),
+  ('unittest.loader', '/usr/lib/python3.14/unittest/loader.py', 'PYMODULE'),
+  ('unittest.main', '/usr/lib/python3.14/unittest/main.py', 'PYMODULE'),
+  ('unittest.result', '/usr/lib/python3.14/unittest/result.py', 'PYMODULE'),
+  ('unittest.runner', '/usr/lib/python3.14/unittest/runner.py', 'PYMODULE'),
+  ('unittest.signals', '/usr/lib/python3.14/unittest/signals.py', 'PYMODULE'),
+  ('unittest.suite', '/usr/lib/python3.14/unittest/suite.py', 'PYMODULE'),
+  ('unittest.util', '/usr/lib/python3.14/unittest/util.py', 'PYMODULE'),
+  ('urllib', '/usr/lib/python3.14/urllib/__init__.py', 'PYMODULE'),
+  ('urllib.error', '/usr/lib/python3.14/urllib/error.py', 'PYMODULE'),
+  ('urllib.parse', '/usr/lib/python3.14/urllib/parse.py', 'PYMODULE'),
+  ('urllib.request', '/usr/lib/python3.14/urllib/request.py', 'PYMODULE'),
+  ('urllib.response', '/usr/lib/python3.14/urllib/response.py', 'PYMODULE'),
+  ('uuid', '/usr/lib/python3.14/uuid.py', 'PYMODULE'),
+  ('webbrowser', '/usr/lib/python3.14/webbrowser.py', 'PYMODULE'),
+  ('xml', '/usr/lib/python3.14/xml/__init__.py', 'PYMODULE'),
+  ('xml.etree', '/usr/lib/python3.14/xml/etree/__init__.py', 'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   '/usr/lib/python3.14/xml/etree/ElementInclude.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   '/usr/lib/python3.14/xml/etree/ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   '/usr/lib/python3.14/xml/etree/ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   '/usr/lib/python3.14/xml/etree/cElementTree.py',
+   'PYMODULE'),
+  ('xml.parsers', '/usr/lib/python3.14/xml/parsers/__init__.py', 'PYMODULE'),
+  ('xml.parsers.expat', '/usr/lib/python3.14/xml/parsers/expat.py', 'PYMODULE'),
+  ('xml.sax', '/usr/lib/python3.14/xml/sax/__init__.py', 'PYMODULE'),
+  ('xml.sax._exceptions',
+   '/usr/lib/python3.14/xml/sax/_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   '/usr/lib/python3.14/xml/sax/expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler', '/usr/lib/python3.14/xml/sax/handler.py', 'PYMODULE'),
+  ('xml.sax.saxutils', '/usr/lib/python3.14/xml/sax/saxutils.py', 'PYMODULE'),
+  ('xml.sax.xmlreader', '/usr/lib/python3.14/xml/sax/xmlreader.py', 'PYMODULE'),
+  ('xmlrpc', '/usr/lib/python3.14/xmlrpc/__init__.py', 'PYMODULE'),
+  ('xmlrpc.client', '/usr/lib/python3.14/xmlrpc/client.py', 'PYMODULE'),
+  ('yarl',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/__init__.py',
+   'PYMODULE'),
+  ('yarl._parse',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_parse.py',
+   'PYMODULE'),
+  ('yarl._path',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_path.py',
+   'PYMODULE'),
+  ('yarl._query',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_query.py',
+   'PYMODULE'),
+  ('yarl._quoters',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_quoters.py',
+   'PYMODULE'),
+  ('yarl._quoting',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_quoting.py',
+   'PYMODULE'),
+  ('yarl._quoting_py',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_quoting_py.py',
+   'PYMODULE'),
+  ('yarl._url',
+   '/home/grvns/Documents/Github Repo/Discord '
+   'Bot/.venv/lib/python3.14/site-packages/yarl/_url.py',
+   'PYMODULE'),
+  ('zipfile', '/usr/lib/python3.14/zipfile/__init__.py', 'PYMODULE'),
+  ('zipfile._path',
+   '/usr/lib/python3.14/zipfile/_path/__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   '/usr/lib/python3.14/zipfile/_path/glob.py',
+   'PYMODULE'),
+  ('zipimport', '/usr/lib/python3.14/zipimport.py', 'PYMODULE')])
