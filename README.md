@@ -296,5 +296,5 @@ PS: Misuse of this code for unauthorized access is illegal and unethical.
 
 ## License
 
-**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) Educational Use Only!
+Educational Purposes. Don't Use this for harm
 # Discord-C2-Architecture-Research
